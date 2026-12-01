@@ -77,3 +77,5 @@ export default async function middleware(req: AuthenticatedRequest, res: Respons
         return res.status(500).json({ error: "Internal server error during authentication" });
     }
 }
+
+// version 1 completed

@@ -214,3 +214,5 @@ The following screenshots showcase the premium dark-mode interface and rich feat
 
 ### 🎉 8. Payment Success (Real-time webhook verified upgrade completion)
 ![Payment Success](screenshots/payment_success.png)
+
+<!-- version 1 completed -->

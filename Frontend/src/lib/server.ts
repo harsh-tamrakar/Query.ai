@@ -25,3 +25,5 @@ export function createClient(request: Request) {
 
   return { supabase, headers }
 }
+
+// version 1 completed

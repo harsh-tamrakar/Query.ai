@@ -47,3 +47,5 @@ export async function checkBillingLimit(req: AuthenticatedRequest, res: Response
     return res.status(500).json({ error: "Internal server error during billing check" });
   }
 }
+
+// version 1 completed

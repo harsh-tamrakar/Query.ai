@@ -40,3 +40,5 @@ export default {
   SYSTEM_PROMPT,
   PROMPT_TEMPLATE,
 };
+
+// version 1 completed

@@ -6,3 +6,5 @@ export function createClient() {
     "sb_publishable_z_PRKcvE84oOhApqVDTJ2w_8SRJtWqL",
   )
 }
+
+// version 1 completed

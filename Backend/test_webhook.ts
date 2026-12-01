@@ -12,3 +12,5 @@ const res = await fetch("http://localhost:3000/payments/webhook", {
 console.log("RESPONSE STATUS:", res.status);
 console.log("RESPONSE BODY:", await res.json());
 process.exit(0);
+
+// version 1 completed

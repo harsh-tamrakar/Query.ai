@@ -94,3 +94,5 @@ body::before {
 .animate-pulse-subtle {
   animation: pulseSubtle 2s ease-in-out infinite;
 }
+
+/* version 1 completed */

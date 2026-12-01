@@ -22,3 +22,5 @@ if (import.meta.hot) {
 } else {
   createRoot(elem).render(app);
 }
+
+// version 1 completed

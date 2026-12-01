@@ -6,3 +6,5 @@ export function createSupabaseClient() {
          process.env.SUPABASE_SECRET_KEY || "",
      )
 }
+
+// version 1 completed
